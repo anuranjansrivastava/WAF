@@ -5,7 +5,7 @@ load_dotenv()
 
 config = {
     "waf": {
-        "port": int(os.getenv("WAF_PORT", 3000)),
+        "port": int(os.getenv("PORT", os.getenv("WAF_PORT", 3000))),
         "env": os.getenv("FLASK_ENV", "development")
     },
     "backend": {

@@ -73,3 +73,14 @@ Runtime state is stored under `data/`, and logs are written under `logs/`. These
 Run the test backend and WAF, then use `demo.html` to exercise the security rules.
 
 The project is intended as an educational and demonstrative WAF. Deploying it to production requires a threat-model review, authentication for management endpoints, centralized persistent state, TLS termination, and additional security hardening.
+
+## Deploy to Render
+
+The repository includes a Render Blueprint that starts the demo backend locally and exposes the WAF as a public web service.
+
+1. Open the Render Blueprint URL below.
+2. Sign in to Render and create the `python-waf-demo` service.
+3. Wait for the first deployment to finish.
+4. Open the service URL and use `/waf/health` or `/api/users`.
+
+[Deploy the WAF demo on Render](https://render.com/deploy?repo=https://github.com/anuranjansrivastava/WAF)
